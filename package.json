@@ -16,7 +16,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "next": "^16.4.5",
+    "next": "^16.4.6",
     "phaser": "3.90.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
